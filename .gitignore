@@ -1,0 +1,15 @@
+# Ignore build directories
+/out/
+/target/
+
+/*.class
+
+# IntelliJ files
+/.idea/
+/*.iml
+
+# Mac OS files
+.DS_Store
+
+# Logs
+*.log
